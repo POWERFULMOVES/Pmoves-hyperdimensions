@@ -46,6 +46,21 @@
         </button>
       </div>
 
+      <section id="sonic-preview" aria-labelledby="sonic-title">
+        <h2 id="sonic-title">CHIT sonic preview</h2>
+        <label for="sonic-file">Local CGP / beats catalog JSON</label>
+        <input id="sonic-file" type="file" accept=".json,application/json">
+        <p id="sonic-status" role="status">Choose a local JSON file.</p>
+        <label for="sonic-track">Audio track</label>
+        <select id="sonic-track" disabled></select>
+        <p id="sonic-detail"></p>
+        <canvas id="sonic-glyph" width="176" height="176" role="img"
+          aria-label="Procedural cymatic glyph" hidden></canvas>
+        <button id="sonic-replay" class="portal-btn" disabled>Preview recorded beats</button>
+        <p id="sonic-pulse"></p>
+        <p>First 120 seconds. Visual timing only; no audio is played.</p>
+      </section>
+
       <!-- Capture Controls -->
       <div id="capture-controls">
         <button id="btn-screenshot" class="portal-btn capture">
@@ -78,5 +93,6 @@
 
   <script src="portal-auth.js"></script>
   <script src="portal.js"></script>
+  <script src="sonic-geometry.js"></script>
 </body>
 </html>
