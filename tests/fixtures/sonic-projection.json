@@ -1,0 +1,74 @@
+{
+  "catalog": [
+    {
+      "name": "Synthetic audio",
+      "sonic_features": {
+        "tempo_bpm": 120.0,
+        "key_strength": 0.7,
+        "sample_rate": 44100,
+        "beat_count": 4,
+        "key": "C#",
+        "scale": "minor",
+        "beat_times": [0.5, 1.0, 1.5, 2.0],
+        "cymatic": {
+          "harmonic_ratio": 0.6,
+          "symmetry": 0.55,
+          "onset_rate": 2.0,
+          "spectral_centroid": 800.0,
+          "n_fold": 4,
+          "named_frequencies": [
+            {"name": "solfeggio_528", "target_hz": 528.0, "peak_hz": 529.0, "magnitude": 0.8}
+          ]
+        },
+        "sonic_features_version": 1,
+        "sonic_features_hash": "2b960fb11dae40f3e68ad537d871ec0704968075b5536a22a6e5d2b844d4b886"
+      }
+    },
+    {"name": "Legacy audio", "bpm": 100}
+  ],
+  "envelope": {
+    "type": "geometry.cgp.v1",
+    "data": {
+      "spec": "chit.cgp.v0.2",
+      "meta": {"source": "synthetic-test", "signed": false},
+      "super_nodes": [{
+        "id": "sn-test",
+        "constellations": [{
+          "id": "const-test",
+          "anchor": [0, 0],
+          "spectrum": [0.5],
+          "points": [{
+            "id": "track-test",
+            "label": "Synthetic audio",
+            "modality": "audio",
+            "proj": 0.5,
+            "conf": 0.5,
+            "meta": {
+              "duration_s": 4,
+              "tempo_bpm": 120.0,
+              "key_strength": 0.7,
+              "sample_rate": 44100,
+              "beat_count": 4,
+              "key": "C#",
+              "scale": "minor",
+              "beat_times": [0.5, 1.0, 1.5, 2.0],
+              "cymatic": {
+                "harmonic_ratio": 0.6,
+                "symmetry": 0.55,
+                "onset_rate": 2.0,
+                "spectral_centroid": 800.0,
+                "n_fold": 4,
+                "named_frequencies": [
+                  {"name": "solfeggio_528", "target_hz": 528.0, "peak_hz": 529.0, "magnitude": 0.8}
+                ]
+              },
+              "sonic_features_version": 1,
+              "sonic_features_hash": "2b960fb11dae40f3e68ad537d871ec0704968075b5536a22a6e5d2b844d4b886"
+            }
+          }]
+        }]
+      }]
+    }
+  },
+  "locator": {"super_node_id": "sn-test", "constellation_id": "const-test", "point_id": "track-test"}
+}

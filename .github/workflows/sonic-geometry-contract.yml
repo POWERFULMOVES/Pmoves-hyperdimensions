@@ -1,0 +1,30 @@
+name: Sonic geometry contract
+
+on:
+  pull_request:
+    branches: [PMOVES.AI-Edition-Hardened]
+    paths:
+      - 'portal/sonic-geometry.js'
+      - 'portal/portal.html'
+      - 'portal/portal.css'
+      - 'tests/sonic-geometry.test.js'
+      - 'tests/fixtures/sonic-projection.json'
+      - '.github/workflows/sonic-geometry-contract.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sonic-geometry-contract-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  contract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - name: Check sonic geometry contract
+        run: node --test tests/sonic-geometry.test.js

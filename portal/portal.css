@@ -292,3 +292,19 @@ body {
     border-top: 1px solid var(--border);
   }
 }
+
+/* Local CHIT sonic preview */
+#voice-panel { overflow-y: auto; min-height: 0; }
+#sonic-preview { display: flex; flex-direction: column; gap: 8px;
+  flex-shrink: 0; padding-block: 12px; border-block: 1px solid #444;
+  overflow-wrap: anywhere; }
+#sonic-preview h2 { font-size: 1rem; }
+#sonic-preview input, #sonic-preview select { max-width: 100%; }
+#sonic-preview p { font-size: 0.8rem; margin: 0; }
+#sonic-glyph { align-self: center; max-width: 100%; height: auto; }
+#sonic-glyph[hidden] { display: none; }
+#sonic-pulse { min-height: 1.2em; color: #fb7185; font-weight: 600; }
+@media (prefers-reduced-motion: no-preference) {
+  #sonic-glyph.sonic-beat { animation: sonic-beat 200ms ease-out; }
+  @keyframes sonic-beat { from { opacity: 0.45; } to { opacity: 1; } }
+}
